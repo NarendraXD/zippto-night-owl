@@ -4,3 +4,7 @@
 - AI helped profile the data and drafted `01_clean.sql`, `run.py` and the Q1-Q5 queries.
 - My check: the audit counts reconcile (340,249 - 3,702 - 10,005 - 8,661 - 900 = 316,981).
 - My check: Q1 matches the audit's final order count.
+## 21 Dec (margin)
+- AI drafted `03_margin.sql`. My check: store-nights = 16 stores x 56 nights = 896, which matches the cost sheet's rule.
+- My check: night orders only come from night-enabled stores, so no store cost is missed.
+- My check: the night share of order_margin (29,343 / 173,726) matches Q3's 16.89%.
