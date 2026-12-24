@@ -8,3 +8,4 @@
 - AI drafted `03_margin.sql`. My check: store-nights = 16 stores x 56 nights = 896, which matches the cost sheet's rule.
 - My check: night orders only come from night-enabled stores, so no store cost is missed.
 - My check: the night share of order_margin (29,343 / 173,726) matches Q3's 16.89%.
+"AI drafted experiment.py. My checks: weekly lifts agree with the Q12 headline (+14.85%), and user counts equal the assignment table (21,098 and 20,902).
