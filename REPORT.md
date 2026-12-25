@@ -86,7 +86,7 @@ shows no lift.
 
 **Could the result be wrong?** The randomisation checks pass, but only eight weeks are observed, so the
 fade could be noise or could reverse. Weekly tests are multiple comparisons (the trend test is the
-more reliable evidence). I did not measure spillover to day orders. The fixed store cost is excluded from
+more reliable evidence).Spillover to day orders is tested in Bonus A and shows no significant effect. The fixed store cost is excluded from
 margin per user because it is the same in both groups.
 
 ## M5. Dashboard
