@@ -114,6 +114,15 @@ on my laptop because Windows Application Control blocked a compiled dependency (
 `altair`). The AI's code had worked in its own tests, so the fault only showed when I ran it locally. I reported
 the exact error, the charts were switched to Plotly, and I re-ran the app to confirm every tab loads.
 
+## Bonus A. Do night users also order more during the day?
+No. Night users' day orders per user were 3.454 before launch and 3.439 after (-0.015), while other
+users went from 3.399 to 3.437 (+0.038). The difference-in-differences is -0.053 (95% CI -0.114 to +0.008,
+p = 0.09): a possible small cannibalisation, but not significant, and at most about 0.05 orders per user
+against 3.27 night orders per night user. In the randomised test, free delivery did not change day orders
+(+0.033, CI -0.026 to +0.091, p = 0.28). Night orders therefore look largely incremental.
+Caveat: night users self-select, so the difference-in-differences is not causal.
+Queries: `sql/07_bonus_day_spillover.sql`, `bonus_spillover.py`.
+
 ## Limitations and next steps
-No bonus analyses yet (day-order spillover, 4-week forecast, ask-the-data chat). Spillover to day orders is
-the most important open question for the recommendation.
+Not done: the 4-week night demand forecast and the ask-the-data chat. Eight weeks of data limit how
+confidently the week-8 fade can be read as permanent.

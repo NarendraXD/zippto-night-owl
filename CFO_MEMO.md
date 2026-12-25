@@ -26,7 +26,7 @@ of users ordering at night (p = 0.38) and left basket size unchanged (Rs 475). T
 **Rs 12.48 lower** (95% CI Rs 10.80 to 14.16).
 
 ## Risks
-- **Spillover:** I have not measured whether night customers order less during the day.
+-  **Spillover:** night users' day orders did not rise or fall significant        (difference-in-differences -0.05 orders per user, p = 0.09), so night orders look largely incremental.
 - **Store cost may not be fully avoidable** if staff or stores serve other purposes.
 - **Only 8 weeks of data:** the fade could still reverse, and city differences may narrow.
 - **Quality:** night refund rate is higher (2.72% vs 1.81%), though on-time is better (80% vs 67%).
