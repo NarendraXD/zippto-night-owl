@@ -9,3 +9,4 @@
 - My check: night orders only come from night-enabled stores, so no store cost is missed.
 - My check: the night share of order_margin (29,343 / 173,726) matches Q3's 16.89%.
 "AI drafted experiment.py. My checks: weekly lifts agree with the Q12 headline (+14.85%), and user counts equal the assignment table (21,098 and 20,902).
+- AI drafted the CFO memo from my query outputs. My check: city totals sum to the overall night loss (-Rs 631,513), and every figure in the memo matches the dashboard.
